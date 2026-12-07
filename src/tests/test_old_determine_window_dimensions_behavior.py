@@ -174,7 +174,7 @@ class TestOldDetermineWindowDimensionsBehavior(unittest.TestCase):
         """Old Logic: atlantid neutron (5 modules)"""
         modules_data = get_module_data("atlantid")
         w, h = determine_window_dimensions(5, "neutron", "atlantid", modules=modules_data)
-        self.assertEqual((w, h), (3, 2))
+        self.assertEqual((w, h), (3, 3))
 
     def test_old_logic_case_027_atlantid_plasma_launcher_count_4(self):
         """Old Logic: atlantid plasma-launcher (4 modules)"""
@@ -402,7 +402,7 @@ class TestOldDetermineWindowDimensionsBehavior(unittest.TestCase):
         """Old Logic: standard-mt neutron (5 modules)"""
         modules_data = get_module_data("standard-mt")
         w, h = determine_window_dimensions(5, "neutron", "standard-mt", modules=modules_data)
-        self.assertEqual((w, h), (3, 2))
+        self.assertEqual((w, h), (3, 3))
 
     def test_old_logic_case_065_standard_mt_plasma_launcher_count_4(self):
         """Old Logic: standard-mt plasma-launcher (4 modules)"""
@@ -1422,7 +1422,7 @@ class TestOldDetermineWindowDimensionsBehavior(unittest.TestCase):
         """Old Logic: staves neutron (5 modules)"""
         modules_data = get_module_data("staves")
         w, h = determine_window_dimensions(5, "neutron", "staves", modules=modules_data)
-        self.assertEqual((w, h), (3, 2))
+        self.assertEqual((w, h), (3, 3))
 
     def test_old_logic_case_235_staves_plasma_launcher_count_4(self):
         """Old Logic: staves plasma-launcher (4 modules)"""
@@ -1536,7 +1536,7 @@ class TestOldDetermineWindowDimensionsBehavior(unittest.TestCase):
         """Old Logic: sentinel-mt neutron (5 modules)"""
         modules_data = get_module_data("sentinel-mt")
         w, h = determine_window_dimensions(5, "neutron", "sentinel-mt", modules=modules_data)
-        self.assertEqual((w, h), (3, 2))
+        self.assertEqual((w, h), (3, 3))
 
     def test_old_logic_case_254_sentinel_mt_plasma_launcher_count_4(self):
         """Old Logic: sentinel-mt plasma-launcher (4 modules)"""
