@@ -122,6 +122,7 @@
                 "key": "neutron",
                 "image": "multi-tool/neutron.webp",
                 "color": "purple",
+                "window_overrides": {"5": [3, 3]},
                 "modules": [
                     {"id": "NC", "type": "core", "label": "Neutron Cannon", "bonus": 1.0, "adjacency": "lesser", "sc_eligible": true, "image": "multi-tool/neutron.webp", "checked": true},
                     {"id": "PF", "type": "bonus", "label": "P-Field Compressor", "bonus": 1.62, "adjacency": "lesser", "sc_eligible": true, "image": "multi-tool/p-field.webp", "checked": true},
